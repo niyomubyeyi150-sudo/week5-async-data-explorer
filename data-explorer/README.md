@@ -203,4 +203,49 @@ Replace the repository URL and folder name with your actual values.
 
 An API key is not required for the endpoints used in this project. An internet connection is needed to load product data.
 
+-----
+## Part 5 — Package Audit
+
+### 1. Check outdated packages
+
+**Command:**
+```bash
+npm outdated
+```
+
+**Result:**
+
+| Package           | Current | Wanted | Latest |
+|---|---:|---:|---:|
+| @tailwindcss/vite | 4.3.3   | 4.3.5  | 4.3.5  |
+| tailwindcss       | 4.3.3   | 4.3.5  | 4.3.5  |
+| vite              | 8.3.5   | 8.4.1  | 8.4.1  |
+
+**Explanation:**
+
+The command identified three packages with newer versions available.
+
+- `@tailwindcss/vite`: Current version is 4.3.3, while the wanted and latest versions are 4.3.5.
+- `tailwindcss`: Current version is 4.3.3, while the wanted and latest versions are 4.3.5.
+- `vite`: Current version is 8.3.5, while the wanted and latest versions are 8.4.1.
+
+The Current column shows the installed version, Wanted shows the newest version allowed by the package.json version range, and Latest shows the newest published version.
+
+### 2. Check security vulnerabilities
+
+**Command:**
+```bash
+npm audit
+```
+
+**Result:**
+```text
+found 0 vulnerabilities
+```
+
+**Explanation:**
+
+npm did not find any known security vulnerabilities in the project's dependency tree.
+
+
 
